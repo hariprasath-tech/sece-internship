@@ -1,0 +1,68 @@
+[33mcommit 6874a9a29512acc3144ba33db63190e939f08417[m
+Author: eliyas2006 <eliyasjahaber@gmail.com>
+Date:   Wed Dec 9 09:05:41 2026 +0530
+
+    Initial project import
+
+ .gitignore                                 |   19 [32m+[m
+ .postman/resources.yaml                    |    9 [32m+[m
+ backend/ai/gemini-test.js                  |   14 [32m+[m
+ backend/index.js                           |    3 [32m+[m
+ backend/package-lock.json                  | 6918 [32m++++++++++++++++++++++++++++[m
+ backend/package.json                       |   34 [32m+[m
+ backend/src/config/cloudinary.js           |   10 [32m+[m
+ backend/src/config/logger.js               |   17 [32m+[m
+ backend/src/demo/sum.js                    |    6 [32m+[m
+ backend/src/middlewares/auth.js            |   21 [32m+[m
+ backend/src/middlewares/rateLimit.js       |   18 [32m+[m
+ backend/src/middlewares/upload.js          |    0
+ backend/src/models/Task.js                 |   54 [32m+[m
+ backend/src/models/User.js                 |   30 [32m+[m
+ backend/src/models/Workspace.js            |   17 [32m+[m
+ backend/src/models/WorkspaceUserMapping.js |   31 [32m+[m
+ backend/src/routes/ai.js                   |   60 [32m+[m
+ backend/src/routes/auth.js                 |   67 [32m+[m
+ backend/src/routes/tasks.js                |  152 [32m+[m
+ backend/src/routes/users.js                |   97 [32m+[m
+ backend/src/routes/workspace.js            |  177 [32m+[m
+ backend/src/server.js                      |   83 [32m+[m
+ backend/src/sockets/socket.js              |   29 [32m+[m
+ backend/src/sockets/socketAuth.js          |   14 [32m+[m
+ backend/src/sockets/workspaceHandler.js    |   60 [32m+[m
+ backend/src/test/middlewares/auth.test.js  |   59 [32m+[m
+ backend/src/test/routes/users.test.js      |  156 [32m+[m
+ backend/src/test/sum.test.js               |   22 [32m+[m
+ backend/src/test/sum1.test.js              |   21 [32m+[m
+ backend/src/test/tasks/task.test.js        |    0
+ frontend/.gitignore                        |   24 [32m+[m
+ frontend/.oxlintrc.json                    |    8 [32m+[m
+ frontend/README.md                         |   16 [32m+[m
+ frontend/index.html                        |   13 [32m+[m
+ frontend/package-lock.json                 | 3156 [32m+++++++++++++[m
+ frontend/package.json                      |   34 [32m+[m
+ frontend/public/favicon.svg                |    1 [32m+[m
+ frontend/public/icons.svg                  |   24 [32m+[m
+ frontend/src/App.css                       |  184 [32m+[m
+ frontend/src/App.jsx                       |  101 [32m+[m
+ frontend/src/api.js                        |   11 [32m+[m
+ frontend/src/assets/hero.png               |  Bin [31m0[m -> [32m13057[m bytes
+ frontend/src/assets/react.svg              |    1 [32m+[m
+ frontend/src/assets/vite.svg               |    1 [32m+[m
+ frontend/src/components/Navbar.jsx         |   74 [32m+[m
+ frontend/src/components/ProtectedRoute.jsx |   14 [32m+[m
+ frontend/src/components/TaskDetails.jsx    |  310 [32m++[m
+ frontend/src/components/TaskForm.jsx       |  117 [32m+[m
+ frontend/src/components/Tasks.jsx          |  205 [32m+[m
+ frontend/src/components/User.jsx           |  168 [32m+[m
+ frontend/src/components/UserForm.jsx       |  111 [32m+[m
+ frontend/src/index.css                     |    1 [32m+[m
+ frontend/src/layout/applayout.jsx          |   40 [32m+[m
+ frontend/src/layout/publiclayout.jsx       |    5 [32m+[m
+ frontend/src/main.jsx                      |   31 [32m+[m
+ frontend/src/pages/login.jsx               |  161 [32m+[m
+ frontend/src/pages/register.jsx            |  128 [32m+[m
+ frontend/src/socket.js                     |    9 [32m+[m
+ frontend/vite.config.js                    |   12 [32m+[m
+ package-lock.json                          |    6 [32m+[m
+ postman/globals/workspace.globals.yaml     |    2 [32m+[m
+ 61 files changed, 13166 insertions(+)
